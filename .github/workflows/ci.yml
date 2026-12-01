@@ -26,7 +26,6 @@ jobs:
   build-windows:
     name: Build Windows EXE
     needs: test
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: windows-latest
     steps:
       - name: Checkout repository
